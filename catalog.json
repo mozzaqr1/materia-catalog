@@ -1,0 +1,32 @@
+[
+  {
+    "id": "WEB-ARCANO-600",
+    "name": "Arcano Grey Granite Tile 60x60",
+    "brand": "Granite Tile",
+    "category": "Keramik & Tile",
+    "finish": "Matte",
+    "width_mm": 600,
+    "height_mm": 600,
+    "coverage_per_box_m2": 1.44,
+    "price_idr": 185000,
+    "color_rgb": [210, 210, 210],
+    "thumbnail_url": "https://mozzaqr1.github.io/materia-catalog/textures/arcano_grey_60x60.jpg",
+    "texture_url": "https://mozzaqr1.github.io/materia-catalog/textures/arcano_grey_60x60.jpg",
+    "source_note": "Katalog Online MATERIA Studio"
+  },
+  {
+    "id": "WEB-PORTLAND-120240",
+    "name": "Portland Grey Big Slab 120x240",
+    "brand": "Big Slab",
+    "category": "Keramik & Tile",
+    "finish": "Matte",
+    "width_mm": 2400,
+    "height_mm": 1200,
+    "coverage_per_box_m2": 2.88,
+    "price_idr": 950000,
+    "color_rgb": [155, 155, 155],
+    "thumbnail_url": "https://mozzaqr1.github.io/materia-catalog/textures/portland_grey_120x240.jpg",
+    "texture_url": "https://mozzaqr1.github.io/materia-catalog/textures/portland_grey_120x240.jpg",
+    "source_note": "Katalog Online MATERIA Studio"
+  }
+]
