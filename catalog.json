@@ -10,8 +10,8 @@
     "coverage_per_box_m2": 1.44,
     "price_idr": 185000,
     "color_rgb": [210, 210, 210],
-    "thumbnail_url": "https://mozzaqr1.github.io/materia-catalog/textures/arcano_grey_60x60.jpg",
-    "texture_url": "https://mozzaqr1.github.io/materia-catalog/textures/arcano_grey_60x60.jpg",
+    "thumbnail_url": "https://mozzaqr1.github.io/materia-catalog/textures/arcano_grey_60x60.png",
+    "texture_url": "https://mozzaqr1.github.io/materia-catalog/textures/arcano_grey_60x60.png",
     "source_note": "Katalog Online MATERIA Studio"
   },
   {
@@ -25,8 +25,8 @@
     "coverage_per_box_m2": 2.88,
     "price_idr": 950000,
     "color_rgb": [155, 155, 155],
-    "thumbnail_url": "https://mozzaqr1.github.io/materia-catalog/textures/portland_grey_120x240.jpg",
-    "texture_url": "https://mozzaqr1.github.io/materia-catalog/textures/portland_grey_120x240.jpg",
+    "thumbnail_url": "https://mozzaqr1.github.io/materia-catalog/textures/portland_grey_120x240.png",
+    "texture_url": "https://mozzaqr1.github.io/materia-catalog/textures/portland_grey_120x240.png",
     "source_note": "Katalog Online MATERIA Studio"
   }
 ]
