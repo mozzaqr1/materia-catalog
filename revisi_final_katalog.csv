@@ -1,0 +1,324 @@
+﻿id,brand,name,field,before,after,reason
+ESSENZA-TILES-WOOD-BROWN,Essenza,Wood Brown,height_mm,900.0,600.0,Ukuran plank kayu Essenza 15x60 cm (150x600 mm)
+ESSENZA-TILES-WOOD-BROWN,Essenza,Wood Brown,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+ESSENZA-TILES-WOOD-DARK-BROWN,Essenza,Wood Dark Brown,height_mm,900.0,600.0,Ukuran plank kayu Essenza 15x60 cm (150x600 mm)
+ESSENZA-TILES-WOOD-DARK-BROWN,Essenza,Wood Dark Brown,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+ESSENZA-TILES-WOOD-GREY,Essenza,Wood Grey,height_mm,900.0,600.0,Ukuran plank kayu Essenza 15x60 cm (150x600 mm)
+ESSENZA-TILES-WOOD-GREY,Essenza,Wood Grey,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+ESSENZA-TILES-WOOD-LIGHT-BROWN,Essenza,Wood Light Brown,height_mm,900.0,600.0,Ukuran plank kayu Essenza 15x60 cm (150x600 mm)
+ESSENZA-TILES-WOOD-LIGHT-BROWN,Essenza,Wood Light Brown,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+GRANITO-TILES-ARTDECO-HARDWOOD,Granito,Artdeco - Hardwood,height_mm,900.0,600.0,Ukuran plank kayu Granito 15x60 cm (150x600 mm)
+GRANITO-TILES-ARTDECO-HARDWOOD,Granito,Artdeco - Hardwood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+GRANITO-TILES-BROWN-PINE-WOOD,Granito,Brown Pine Wood,height_mm,900.0,600.0,Ukuran plank kayu Granito 15x60 cm (150x600 mm)
+GRANITO-TILES-BROWN-PINE-WOOD,Granito,Brown Pine Wood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+GRANITO-TILES-CHEQUER-BLOCK,Granito,Chequer Block,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-CHEQUER-BLOCK,Granito,Chequer Block,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-CHEQUER-BLOCK,Granito,Chequer Block,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-CHEQUER-BLOCK,Granito,Chequer Block,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-COASTLINE-STICK,Granito,Coastline Stick,width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-COASTLINE-STICK,Granito,Coastline Stick,series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-CREAMSTONE-ROMBO,Granito,Creamstone Rombo,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-CREAMSTONE-ROMBO,Granito,Creamstone Rombo,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-CREAMSTONE-ROMBO,Granito,Creamstone Rombo,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-CREAMSTONE-ROMBO,Granito,Creamstone Rombo,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-CUBIC,Granito,Cubic,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-CUBIC,Granito,Cubic,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-CUBIC,Granito,Cubic,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-CUBIC,Granito,Cubic,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-DARK-MAHOGANY-WOOD,Granito,Dark Mahogany Wood,height_mm,900.0,600.0,Ukuran plank kayu Granito 15x60 cm (150x600 mm)
+GRANITO-TILES-DARK-MAHOGANY-WOOD,Granito,Dark Mahogany Wood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+GRANITO-TILES-GRIDSTONE-ROMBO,Granito,Gridstone Rombo,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-GRIDSTONE-ROMBO,Granito,Gridstone Rombo,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-GRIDSTONE-ROMBO,Granito,Gridstone Rombo,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-GRIDSTONE-ROMBO,Granito,Gridstone Rombo,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-MIDWAY-BAR,Granito,Midway Bar,width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-MIDWAY-BAR,Granito,Midway Bar,series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-NATURAL-OAK-WOOD,Granito,Natural Oak Wood,height_mm,900.0,600.0,Ukuran plank kayu Granito 15x60 cm (150x600 mm)
+GRANITO-TILES-NATURAL-OAK-WOOD,Granito,Natural Oak Wood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+GRANITO-TILES-OCTAGON,Granito,Octagon,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-OCTAGON,Granito,Octagon,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-OCTAGON,Granito,Octagon,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-OCTAGON,Granito,Octagon,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-PUZZLE-BIANCO,Granito,Puzzle Bianco,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-PUZZLE-BIANCO,Granito,Puzzle Bianco,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-PUZZLE-BIANCO,Granito,Puzzle Bianco,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-PUZZLE-BIANCO,Granito,Puzzle Bianco,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-SEAWAY-STORM-L,Granito,Seaway Storm (L),width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-SEAWAY-STORM-L,Granito,Seaway Storm (L),series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-SEAWAY-STORM-M,Granito,Seaway Storm (M),width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-SEAWAY-STORM-M,Granito,Seaway Storm (M),series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-SEAWAY-STORM-R,Granito,Seaway Storm (R),width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-SEAWAY-STORM-R,Granito,Seaway Storm (R),series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-SLATESTONE-ROMBO,Granito,Slatestone Rombo,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-SLATESTONE-ROMBO,Granito,Slatestone Rombo,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-SLATESTONE-ROMBO,Granito,Slatestone Rombo,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-SLATESTONE-ROMBO,Granito,Slatestone Rombo,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-STREAM-L,Granito,Stream (L),width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-STREAM-L,Granito,Stream (L),series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-STREAM-M,Granito,Stream (M),width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-STREAM-M,Granito,Stream (M),series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-STREAM-R,Granito,Stream (R),width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-STREAM-R,Granito,Stream (R),series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-STRIPE-LINE-ALUMINA,Granito,Stripe Line Alumina,width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-STRIPE-LINE-ALUMINA,Granito,Stripe Line Alumina,series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-STRIPE-LINE-HELIUM,Granito,Stripe Line Helium,width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-STRIPE-LINE-HELIUM,Granito,Stripe Line Helium,series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+GRANITO-TILES-WHITE-BIRCH-WOOD,Granito,White Birch Wood,height_mm,900.0,600.0,Ukuran plank kayu Granito 15x60 cm (150x600 mm)
+GRANITO-TILES-WHITE-BIRCH-WOOD,Granito,White Birch Wood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+GRANITO-TILES-WHITE-GRID-BLACK,Granito,White Grid Black,width_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-WHITE-GRID-BLACK,Granito,White Grid Black,height_mm,600.0,300.0,Ukuran lembar mozaik/dekor Granito 30x30 cm (300x300 mm)
+GRANITO-TILES-WHITE-GRID-BLACK,Granito,White Grid Black,coverage_per_box_m2,1.44,0.9,10 lembar x 300x300 mm = 0.90 m2/box
+GRANITO-TILES-WHITE-GRID-BLACK,Granito,White Grid Black,series,Tiles 60x60,Mosaic 30x30,Seri mozaik 30x30 cm
+GRANITO-TILES-ZIG-ZAG-STONE-ESPRESSO,Granito,Zig Zag Stone Espresso,width_mm,600.0,300.0,Ukuran list/strip/dekor Granito 30x60 cm (300x600 mm)
+GRANITO-TILES-ZIG-ZAG-STONE-ESPRESSO,Granito,Zig Zag Stone Espresso,series,Tiles 60x60,Decor Tile 30x60,Seri dekor 30x60 cm
+NIRO-GRANITE-PEBBLES-LITE-COLLECTION-2,Niro Granite,Pebbles (Lite Collection) (2),width_mm,600.0,300.0,Ukuran ubin dinding/dekor Niro Granite 30x60 cm (300x600 mm)
+NIRO-GRANITE-PEBBLES-LITE-COLLECTION-2,Niro Granite,Pebbles (Lite Collection) (2),series,Lite Collection,Wall Tile 30x60,Seri ubin 30x60 cm
+NIRO-GRANITE-PEBBLES-LITE-COLLECTION-3,Niro Granite,Pebbles (Lite Collection) (3),width_mm,600.0,300.0,Ukuran ubin dinding/dekor Niro Granite 30x60 cm (300x600 mm)
+NIRO-GRANITE-PEBBLES-LITE-COLLECTION-3,Niro Granite,Pebbles (Lite Collection) (3),series,Lite Collection,Wall Tile 30x60,Seri ubin 30x60 cm
+NIRO-GRANITE-PEBBLES-LITE-COLLECTION,Niro Granite,Pebbles (Lite Collection),width_mm,600.0,300.0,Ukuran ubin dinding/dekor Niro Granite 30x60 cm (300x600 mm)
+NIRO-GRANITE-PEBBLES-LITE-COLLECTION,Niro Granite,Pebbles (Lite Collection),series,Lite Collection,Wall Tile 30x60,Seri ubin 30x60 cm
+NIRO-GRANITE-PEBBLES-DECO-LITE-COLLECTION-2,Niro Granite,Pebbles Deco (Lite Collection) (2),width_mm,600.0,300.0,Ukuran ubin dinding/dekor Niro Granite 30x60 cm (300x600 mm)
+NIRO-GRANITE-PEBBLES-DECO-LITE-COLLECTION-2,Niro Granite,Pebbles Deco (Lite Collection) (2),series,Lite Collection,Wall Tile 30x60,Seri ubin 30x60 cm
+NIRO-GRANITE-PEBBLES-DECO-LITE-COLLECTION-3,Niro Granite,Pebbles Deco (Lite Collection) (3),width_mm,600.0,300.0,Ukuran ubin dinding/dekor Niro Granite 30x60 cm (300x600 mm)
+NIRO-GRANITE-PEBBLES-DECO-LITE-COLLECTION-3,Niro Granite,Pebbles Deco (Lite Collection) (3),series,Lite Collection,Wall Tile 30x60,Seri ubin 30x60 cm
+NIRO-GRANITE-PEBBLES-DECO-LITE-COLLECTION,Niro Granite,Pebbles Deco (Lite Collection),width_mm,600.0,300.0,Ukuran ubin dinding/dekor Niro Granite 30x60 cm (300x600 mm)
+NIRO-GRANITE-PEBBLES-DECO-LITE-COLLECTION,Niro Granite,Pebbles Deco (Lite Collection),series,Lite Collection,Wall Tile 30x60,Seri ubin 30x60 cm
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION-2,Niro Granite,Rockwood (Lite Collection) (2),width_mm,600.0,150.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION-2,Niro Granite,Rockwood (Lite Collection) (2),coverage_per_box_m2,1.44,1.08,12 keping x 150x600 mm = 1.08 m2/box
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION-2,Niro Granite,Rockwood (Lite Collection) (2),series,Lite Collection,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION-2,Niro Granite,Rockwood (Lite Collection) (2),finish,Porcelain Tile,Matte Wood,Finish motif kayu
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION,Niro Granite,Rockwood (Lite Collection),width_mm,600.0,150.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION,Niro Granite,Rockwood (Lite Collection),coverage_per_box_m2,1.44,1.08,12 keping x 150x600 mm = 1.08 m2/box
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION,Niro Granite,Rockwood (Lite Collection),series,Lite Collection,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-ROCKWOOD-LITE-COLLECTION,Niro Granite,Rockwood (Lite Collection),finish,Porcelain Tile,Matte Wood,Finish motif kayu
+NIRO-GRANITE-SOFTWOOD-2,Niro Granite,Softwood (2),height_mm,900.0,600.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-SOFTWOOD-2,Niro Granite,Softwood (2),series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-SOFTWOOD-3,Niro Granite,Softwood (3),height_mm,900.0,600.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-SOFTWOOD-3,Niro Granite,Softwood (3),series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-SOFTWOOD,Niro Granite,Softwood,height_mm,900.0,600.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-SOFTWOOD,Niro Granite,Softwood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-WENGE,Niro Granite,Wenge,height_mm,900.0,600.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-WENGE,Niro Granite,Wenge,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-WOOD-2,Niro Granite,Wood (2),height_mm,900.0,600.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-WOOD-2,Niro Granite,Wood (2),series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+NIRO-GRANITE-WOOD,Niro Granite,Wood,height_mm,900.0,600.0,Ukuran plank kayu Niro Granite 15x60 cm (150x600 mm)
+NIRO-GRANITE-WOOD,Niro Granite,Wood,series,Wood Plank 15x90,Wood Plank 15x60,Seri plank kayu 15x60 cm
+INDOGRESS-WOOD-HAZEL-RED-BROWN,Indogress,Hazel Red Brown,height_mm,900.0,600.0,Ukuran plank kayu seri Hazel/Maple/Samona 15x60 cm (150x600 mm)
+INDOGRESS-WOOD-HAZEL-RED-BROWN,Indogress,Hazel Red Brown,series,Wood,Wood 15x60,Seri plank kayu 15x60 cm
+INDOGRESS-WOOD-HAZEL-WHITE,Indogress,Hazel White,height_mm,900.0,600.0,Ukuran plank kayu seri Hazel/Maple/Samona 15x60 cm (150x600 mm)
+INDOGRESS-WOOD-HAZEL-WHITE,Indogress,Hazel White,series,Wood,Wood 15x60,Seri plank kayu 15x60 cm
+INDOGRESS-WOOD-MAPLE-BEIGE,Indogress,Maple Beige,height_mm,900.0,600.0,Ukuran plank kayu seri Hazel/Maple/Samona 15x60 cm (150x600 mm)
+INDOGRESS-WOOD-MAPLE-BEIGE,Indogress,Maple Beige,series,Wood,Wood 15x60,Seri plank kayu 15x60 cm
+INDOGRESS-WOOD-MAPLE-GREY,Indogress,Maple Grey,height_mm,900.0,600.0,Ukuran plank kayu seri Hazel/Maple/Samona 15x60 cm (150x600 mm)
+INDOGRESS-WOOD-MAPLE-GREY,Indogress,Maple Grey,series,Wood,Wood 15x60,Seri plank kayu 15x60 cm
+INDOGRESS-WOOD-SAMONA-BROWN,Indogress,Samona Brown,height_mm,900.0,600.0,Ukuran plank kayu seri Hazel/Maple/Samona 15x60 cm (150x600 mm)
+INDOGRESS-WOOD-SAMONA-BROWN,Indogress,Samona Brown,series,Wood,Wood 15x60,Seri plank kayu 15x60 cm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6001-SPC,TACO,Nexacore 600 - TV 6001 SPC,width_mm,172.0,180.0,Lebar plank TACO Nexacore 600 = 180 mm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6001-SPC,TACO,Nexacore 600 - TV 6001 SPC,coverage_per_box_m2,2.1,1.76,8 plank x 180x1220 mm = 1.76 m2/box
+TACO-SPC-FLOORING-NEXACORE-600-TV-6002-SPC,TACO,Nexacore 600 - TV 6002 SPC,width_mm,172.0,180.0,Lebar plank TACO Nexacore 600 = 180 mm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6002-SPC,TACO,Nexacore 600 - TV 6002 SPC,coverage_per_box_m2,2.1,1.76,8 plank x 180x1220 mm = 1.76 m2/box
+TACO-SPC-FLOORING-NEXACORE-600-TV-6003-SPC,TACO,Nexacore 600 - TV 6003 SPC,width_mm,172.0,180.0,Lebar plank TACO Nexacore 600 = 180 mm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6003-SPC,TACO,Nexacore 600 - TV 6003 SPC,coverage_per_box_m2,2.1,1.76,8 plank x 180x1220 mm = 1.76 m2/box
+TACO-SPC-FLOORING-NEXACORE-600-TV-6004-SPC,TACO,Nexacore 600 - TV 6004 SPC,width_mm,172.0,180.0,Lebar plank TACO Nexacore 600 = 180 mm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6004-SPC,TACO,Nexacore 600 - TV 6004 SPC,coverage_per_box_m2,2.1,1.76,8 plank x 180x1220 mm = 1.76 m2/box
+TACO-SPC-FLOORING-NEXACORE-600-TV-6005-SPC,TACO,Nexacore 600 - TV 6005 SPC,width_mm,172.0,180.0,Lebar plank TACO Nexacore 600 = 180 mm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6005-SPC,TACO,Nexacore 600 - TV 6005 SPC,coverage_per_box_m2,2.1,1.76,8 plank x 180x1220 mm = 1.76 m2/box
+TACO-SPC-FLOORING-NEXACORE-600-TV-6006-SPC,TACO,Nexacore 600 - TV 6006 SPC,width_mm,172.0,180.0,Lebar plank TACO Nexacore 600 = 180 mm
+TACO-SPC-FLOORING-NEXACORE-600-TV-6006-SPC,TACO,Nexacore 600 - TV 6006 SPC,coverage_per_box_m2,2.1,1.76,8 plank x 180x1220 mm = 1.76 m2/box
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5501-SPC,TACO,Ultracore 500 - TV 5501 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5501-SPC,TACO,Ultracore 500 - TV 5501 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5502-SPC,TACO,Ultracore 500 - TV 5502 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5502-SPC,TACO,Ultracore 500 - TV 5502 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5503-SPC,TACO,Ultracore 500 - TV 5503 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5503-SPC,TACO,Ultracore 500 - TV 5503 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5504-SPC,TACO,Ultracore 500 - TV 5504 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5504-SPC,TACO,Ultracore 500 - TV 5504 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5505-SPC,TACO,Ultracore 500 - TV 5505 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5505-SPC,TACO,Ultracore 500 - TV 5505 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5507-SPC,TACO,Ultracore 500 - TV 5507 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5507-SPC,TACO,Ultracore 500 - TV 5507 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5508-SPC,TACO,Ultracore 500 - TV 5508 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5508-SPC,TACO,Ultracore 500 - TV 5508 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5509-SPC,TACO,Ultracore 500 - TV 5509 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5509-SPC,TACO,Ultracore 500 - TV 5509 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5510-SPC,TACO,Ultracore 500 - TV 5510 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5510-SPC,TACO,Ultracore 500 - TV 5510 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5511-SPC,TACO,Ultracore 500 - TV 5511 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5511-SPC,TACO,Ultracore 500 - TV 5511 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5512-SPC,TACO,Ultracore 500 - TV 5512 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5512-SPC,TACO,Ultracore 500 - TV 5512 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5516-SPC,TACO,Ultracore 500 - TV 5516 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5516-SPC,TACO,Ultracore 500 - TV 5516 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5517-SPC,TACO,Ultracore 500 - TV 5517 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5517-SPC,TACO,Ultracore 500 - TV 5517 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5518-SPC,TACO,Ultracore 500 - TV 5518 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5518-SPC,TACO,Ultracore 500 - TV 5518 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5519-SPC,TACO,Ultracore 500 - TV 5519 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5519-SPC,TACO,Ultracore 500 - TV 5519 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5520-SPC,TACO,Ultracore 500 - TV 5520 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5520-SPC,TACO,Ultracore 500 - TV 5520 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5521-SPC,TACO,Ultracore 500 - TV 5521 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5521-SPC,TACO,Ultracore 500 - TV 5521 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5522-SPC,TACO,Ultracore 500 - TV 5522 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5522-SPC,TACO,Ultracore 500 - TV 5522 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5523-SPC,TACO,Ultracore 500 - TV 5523 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5523-SPC,TACO,Ultracore 500 - TV 5523 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5524-SPC,TACO,Ultracore 500 - TV 5524 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5524-SPC,TACO,Ultracore 500 - TV 5524 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5525-SPC,TACO,Ultracore 500 - TV 5525 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5525-SPC,TACO,Ultracore 500 - TV 5525 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5526-SPC,TACO,Ultracore 500 - TV 5526 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5526-SPC,TACO,Ultracore 500 - TV 5526 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5527-SPC,TACO,Ultracore 500 - TV 5527 SPC,height_mm,1220.0,1210.0,Panjang plank TACO Ultracore SPC = 1210 mm (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-TV-5527-SPC,TACO,Ultracore 500 - TV 5527 SPC,coverage_per_box_m2,2.1,2.08,10 plank x 172x1210 mm = 2.08 m2/box (terverifikasi katalog TACO)
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5527-SHR,TACO,Ultracore 500 Herringbone - TV 5527 SHR,width_mm,127.0,128.0,Lebar plank TACO SPC Herringbone = 128 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5527-SHR,TACO,Ultracore 500 Herringbone - TV 5527 SHR,height_mm,635.0,640.0,Panjang plank TACO SPC Herringbone = 640 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5527-SHR,TACO,Ultracore 500 Herringbone - TV 5527 SHR,coverage_per_box_m2,1.94,1.8,Cakupan box TACO SPC Herringbone = 1.80 m2/box
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5528-SHR,TACO,Ultracore 500 Herringbone - TV 5528 SHR,width_mm,127.0,128.0,Lebar plank TACO SPC Herringbone = 128 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5528-SHR,TACO,Ultracore 500 Herringbone - TV 5528 SHR,height_mm,635.0,640.0,Panjang plank TACO SPC Herringbone = 640 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5528-SHR,TACO,Ultracore 500 Herringbone - TV 5528 SHR,coverage_per_box_m2,1.94,1.8,Cakupan box TACO SPC Herringbone = 1.80 m2/box
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5529-SHR,TACO,Ultracore 500 Herringbone - TV 5529 SHR,width_mm,127.0,128.0,Lebar plank TACO SPC Herringbone = 128 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5529-SHR,TACO,Ultracore 500 Herringbone - TV 5529 SHR,height_mm,635.0,640.0,Panjang plank TACO SPC Herringbone = 640 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5529-SHR,TACO,Ultracore 500 Herringbone - TV 5529 SHR,coverage_per_box_m2,1.94,1.8,Cakupan box TACO SPC Herringbone = 1.80 m2/box
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5530-SHR,TACO,Ultracore 500 Herringbone - TV 5530 SHR,width_mm,127.0,128.0,Lebar plank TACO SPC Herringbone = 128 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5530-SHR,TACO,Ultracore 500 Herringbone - TV 5530 SHR,height_mm,635.0,640.0,Panjang plank TACO SPC Herringbone = 640 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5530-SHR,TACO,Ultracore 500 Herringbone - TV 5530 SHR,coverage_per_box_m2,1.94,1.8,Cakupan box TACO SPC Herringbone = 1.80 m2/box
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5531-SHR,TACO,Ultracore 500 Herringbone - TV 5531 SHR,width_mm,127.0,128.0,Lebar plank TACO SPC Herringbone = 128 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5531-SHR,TACO,Ultracore 500 Herringbone - TV 5531 SHR,height_mm,635.0,640.0,Panjang plank TACO SPC Herringbone = 640 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5531-SHR,TACO,Ultracore 500 Herringbone - TV 5531 SHR,coverage_per_box_m2,1.94,1.8,Cakupan box TACO SPC Herringbone = 1.80 m2/box
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5532-SHR,TACO,Ultracore 500 Herringbone - TV 5532 SHR,width_mm,127.0,128.0,Lebar plank TACO SPC Herringbone = 128 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5532-SHR,TACO,Ultracore 500 Herringbone - TV 5532 SHR,height_mm,635.0,640.0,Panjang plank TACO SPC Herringbone = 640 mm
+TACO-SPC-FLOORING-ULTRACORE-500-HERRINGBONE-TV-5532-SHR,TACO,Ultracore 500 Herringbone - TV 5532 SHR,coverage_per_box_m2,1.94,1.8,Cakupan box TACO SPC Herringbone = 1.80 m2/box
+TACO-PVC-EDGING-TE-P1235,TACO,TE P1235,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-P1236,TACO,TE P1236,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-P1238,TACO,TE P1238,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-P1239,TACO,TE P1239,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-P1251,TACO,TE P1251,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-P7012,TACO,TE P7012,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-P888,TACO,TE P888,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S001,TACO,TE S001,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S002,TACO,TE S002,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S002G,TACO,TE S002G,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S003,TACO,TE S003,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S003G,TACO,TE S003G,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S004G,TACO,TE S004G,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S006,TACO,TE S006,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S007,TACO,TE S007,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S009,TACO,TE S009,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S013,TACO,TE S013,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S014,TACO,TE S014,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S014G,TACO,TE S014G,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S016,TACO,TE S016,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S017,TACO,TE S017,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S019,TACO,TE S019,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S022,TACO,TE S022,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S022G,TACO,TE S022G,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S037,TACO,TE S037,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S040,TACO,TE S040,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S048,TACO,TE S048,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S050,TACO,TE S050,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S052,TACO,TE S052,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S053,TACO,TE S053,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S056,TACO,TE S056,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S057,TACO,TE S057,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S062,TACO,TE S062,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S063,TACO,TE S063,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S064,TACO,TE S064,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S065,TACO,TE S065,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S066,TACO,TE S066,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S067,TACO,TE S067,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S068,TACO,TE S068,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S069,TACO,TE S069,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S072,TACO,TE S072,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S073,TACO,TE S073,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S074,TACO,TE S074,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S075,TACO,TE S075,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-S076,TACO,TE S076,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W002-KY,TACO,TE W002 KY,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0136,TACO,TE W0136,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0137,TACO,TE W0137,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0140,TACO,TE W0140,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0141,TACO,TE W0141,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0142,TACO,TE W0142,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0143,TACO,TE W0143,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W0144,TACO,TE W0144,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W102,TACO,TE W102,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W103,TACO,TE W103,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W1038,TACO,TE W1038,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W106,TACO,TE W106,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W109,TACO,TE W109,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W111-5008,TACO,TE W111 5008,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W119,TACO,TE W119,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W120,TACO,TE W120,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W1202-5002,TACO,TE W1202 5002,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W1205,TACO,TE W1205,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W1215,TACO,TE W1215,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W1216,TACO,TE W1216,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W1218,TACO,TE W1218,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W129,TACO,TE W129,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W130,TACO,TE W130,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W131,TACO,TE W131,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W134,TACO,TE W134,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W151,TACO,TE W151,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W154,TACO,TE W154,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W178,TACO,TE W178,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W202,TACO,TE W202,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W215,TACO,TE W215,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W217,TACO,TE W217,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W222,TACO,TE W222,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W223,TACO,TE W223,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W224,TACO,TE W224,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W225,TACO,TE W225,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W226,TACO,TE W226,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W227,TACO,TE W227,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W233,TACO,TE W233,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W252,TACO,TE W252,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W261,TACO,TE W261,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W276,TACO,TE W276,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W308,TACO,TE W308,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W317,TACO,TE W317,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W321-5009,TACO,TE W321 5009,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W325-5005,TACO,TE W325 5005,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W352,TACO,TE W352,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W355,TACO,TE W355,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W356,TACO,TE W356,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W357,TACO,TE W357,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W361,TACO,TE W361,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W362,TACO,TE W362,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W363,TACO,TE W363,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W371,TACO,TE W371,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W372,TACO,TE W372,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W373,TACO,TE W373,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W374,TACO,TE W374,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5002,TACO,TE W5002,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5010,TACO,TE W5010,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5026,TACO,TE W5026,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5027,TACO,TE W5027,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5028,TACO,TE W5028,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5029,TACO,TE W5029,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5031,TACO,TE W5031,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5032,TACO,TE W5032,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5034,TACO,TE W5034,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5035,TACO,TE W5035,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5036,TACO,TE W5036,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W5037,TACO,TE W5037,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W802,TACO,TE W802,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W806,TACO,TE W806,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W807,TACO,TE W807,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W821,TACO,TE W821,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W824,TACO,TE W824,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W825,TACO,TE W825,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W845,TACO,TE W845,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W849,TACO,TE W849,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W850,TACO,TE W850,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W852,TACO,TE W852,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W853,TACO,TE W853,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W884,TACO,TE W884,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W887-JG,TACO,TE W887 JG,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W889,TACO,TE W889,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W900-5001,TACO,TE W900 5001,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W903,TACO,TE W903,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W906,TACO,TE W906,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W907,TACO,TE W907,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W910,TACO,TE W910,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
+TACO-PVC-EDGING-TE-W918,TACO,TE W918,coverage_per_box_m2,2.1,1.0,1 roll = 1.00 m2 acuan
